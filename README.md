@@ -6,7 +6,16 @@ Macht aus deutschen Geschichten im Textformat Hörspiele: Ein Erzähler liest, u
 
 > **Achtung, Abschaltung:** OpenAI stellt das verwendete Sprachmodell `gpt-4o-mini-tts` laut [Ankündigung](https://developers.openai.com/api/docs/deprecations) am 6. Januar 2027 ab. Danach muss der Teil, der die Sprache erzeugt (`Studio.sprich` in `hoerspiel.py`), auf einen anderen Dienst umgestellt werden.
 
-## Einrichten
+## Als Skill in Claude Code
+
+```
+/plugin marketplace add aignermax/hoerspiel-werkstatt
+/plugin install hoerspiel-werkstatt@hoerspiel-werkstatt
+```
+
+Danach im Ordner mit den eigenen Geschichten zum Beispiel schreiben: „Mach aus dieser Geschichte ein Hörspiel“, oder den Skill direkt mit `/hoerspiel-werkstatt:hoerspiel` aufrufen. Claude richtet alles ein, schlägt Stimmen vor und fragt, bevor Kosten entstehen. Ein eigener OpenAI-API-Key ist nötig.
+
+## Ohne Claude Code einrichten
 
 ```bash
 python3 -m venv .venv

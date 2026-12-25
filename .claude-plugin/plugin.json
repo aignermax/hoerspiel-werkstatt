@@ -1,0 +1,8 @@
+{
+  "name": "hoerspiel-werkstatt",
+  "version": "0.1.0",
+  "description": "Macht aus deutschen Geschichten Hörspiele als MP3, jede Figur mit eigener KI-Stimme.",
+  "author": { "name": "aignermax" },
+  "repository": "https://github.com/aignermax/hoerspiel-werkstatt",
+  "license": "MIT"
+}

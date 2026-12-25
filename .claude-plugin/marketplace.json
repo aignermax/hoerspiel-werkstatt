@@ -1,0 +1,12 @@
+{
+  "name": "hoerspiel-werkstatt",
+  "description": "Hörspiele aus eigenen Geschichten erzeugen",
+  "owner": { "name": "aignermax" },
+  "plugins": [
+    {
+      "name": "hoerspiel-werkstatt",
+      "source": "./",
+      "description": "Macht aus deutschen Geschichten Hörspiele als MP3, jede Figur mit eigener KI-Stimme."
+    }
+  ]
+}

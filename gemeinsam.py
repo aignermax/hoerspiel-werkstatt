@@ -2,7 +2,7 @@
 import asyncio, json, os, re, sys
 import aiohttp
 
-HIER = os.path.dirname(os.path.abspath(__file__))
+HIER = os.getcwd()        # Projektordner mit texte/, rollen/, figuren.json und .env
 API = os.environ.get('OPENAI_BASE_URL', 'https://api.openai.com/v1')
 TTS_MODELL = os.environ.get('TTS_MODELL', 'gpt-4o-mini-tts')
 HOER_MODELL = os.environ.get('HOER_MODELL', 'gpt-4o-mini-transcribe')
@@ -41,13 +41,16 @@ def key():
 
 
 def figuren(pfad=None):
-    with open(pfad or os.path.join(HIER, 'figuren.json'), encoding='utf-8') as f:
+    pfad = pfad or os.path.join(HIER, 'figuren.json')
+    if not os.path.exists(pfad):
+        sys.exit(f'{pfad} fehlt. Bitte im Projektordner aufrufen (Vorlage: figuren.json im Repository).')
+    with open(pfad, encoding='utf-8') as f:
         return json.load(f)
 
 
 def geschichte(ordner, nr):
     """-> (Dateiname ohne Endung, Titel, Text)"""
-    treffer = [f for f in sorted(os.listdir(ordner)) if f.startswith(nr + '_') and f.endswith('.txt')]
+    treffer = [f for f in sorted(os.listdir(ordner) if os.path.isdir(ordner) else []) if f.startswith(nr + '_') and f.endswith('.txt')]
     if len(treffer) != 1:
         sys.exit(f'Zu Nummer {nr} gibt es {len(treffer)} Textdateien in {ordner}, erwartet wird genau eine.')
     with open(os.path.join(ordner, treffer[0]), encoding='utf-8') as f:
