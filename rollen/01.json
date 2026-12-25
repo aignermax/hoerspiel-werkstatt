@@ -1,0 +1,7 @@
+{
+ "rede": {"1": "Pip", "2": "Borste", "3": "Borste", "4": "Pip", "5": "Borste", "6": "Pip", "7": "Frau Uhu", "8": "Frau Uhu", "9": "Borste", "10": "Frau Uhu", "11": "Frau Uhu"},
+ "regie": {"1": "leise, unsicher", "4": "verlegen", "5": "ängstlich flüsternd", "6": "vorsichtig rufend", "10": "schmunzelnd", "11": "schmunzelnd"},
+ "art": {},
+ "gedanken": {"Gespenster haben bestimmt keine Laterne.": "Pip"},
+ "strittig": []
+}

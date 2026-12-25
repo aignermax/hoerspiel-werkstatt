@@ -1,0 +1,26 @@
+{
+ "album": "Geschichten vom Laternenwald",
+ "erzaehler": {
+  "stimme": "cedar",
+  "anweisung": "Du liest einem Kind eine Gute-Nacht-Geschichte auf Deutsch vor. Sprich akzentfreies Hochdeutsch, besonders warm, weich und liebevoll, mit einem Lächeln in der Stimme, ruhig und geborgen. Spiele lustige Stellen mit einem Schmunzeln und Geräuschwörter verspielt, aber nie schrill oder laut. Gemütliches Tempo, kleine Pausen zwischen den Absätzen. Lies genau den Text vor."
+ },
+ "figuren": {
+  "Pip": {
+   "beschreibung": "junger, neugieriger Fuchs",
+   "stimme": "verse",
+   "klang": "ein junger Fuchs, neugierig, übermütig und herzlich."
+  },
+  "Borste": {
+   "beschreibung": "vorsichtiger Igel, Pips bester Freund",
+   "stimme": "fable",
+   "klang": "ein kleiner Igel, vorsichtig, freundlich, ein bisschen umständlich."
+  },
+  "Frau Uhu": {
+   "beschreibung": "weise alte Eule",
+   "auch": ["Die Eule", "Eule"],
+   "stimme": "sage",
+   "klang": "eine weise alte Eule, ruhig, warm, mit trockenem Humor."
+  }
+ },
+ "hoerhinweis": "Deutsches Hörspiel mit Pip, Borste und Frau Uhu. Kurze deutsche Ausrufe wie: Nein. Komm! Psst! Oh. Siehst du. Okay."
+}

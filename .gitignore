@@ -1,0 +1,11 @@
+.env
+.cache/
+.venv/
+__pycache__/
+mp3/
+# Eigene Geschichten und Figuren bleiben privat, nur das Beispiel wird geteilt
+/texte/*
+!/texte/01_die_Laterne_im_Nebel.txt
+/rollen/*
+!/rollen/01.json
+/privat/
